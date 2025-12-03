@@ -106,6 +106,8 @@ You can drag and move around the widgets, as well as click them to select them t
 
 You can hover over a widget t oview it's name and Z value, and widgets with visibility toggled off will be faded.
 
+Yuo can resize widgets in the editor, and by holding shift and dragging an orange corner, you can preserve aspect ratio while resizing.
+
 </details>
 
 
