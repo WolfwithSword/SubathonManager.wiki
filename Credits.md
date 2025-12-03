@@ -1,5 +1,4 @@
-﻿# Credits
-
+﻿
 - Maintainers
   - [@WolfwithSword](https://github.com/WolfwithSword) 
   - TODO

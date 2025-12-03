@@ -1,7 +1,4 @@
-﻿# Configuration
-
-
-## App Settings
+﻿## App Settings
 
 <details>
 <summary>Config</summary>

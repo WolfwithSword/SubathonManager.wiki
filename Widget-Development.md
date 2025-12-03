@@ -1,6 +1,4 @@
-﻿# Widget Development
-
-You can develop your own widgets by either modifying the existing [presets](https://github.com/WolfwithSword/SubathonManager/tree/main/presets)
+﻿You can develop your own widgets by either modifying the existing [presets](https://github.com/WolfwithSword/SubathonManager/tree/main/presets)
 or by developing your own, with a few considerations.
 
 For developing your own, you will need to implement certain function names to accept data that is pushed to each widget.

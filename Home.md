@@ -1,6 +1,4 @@
-﻿# Subathon Manager Wiki
-
-Welcome to the **Subathon Manager Wiki**!
+﻿Welcome to the **Subathon Manager Wiki**!
 
 Use the sidebar or links below to navigate:
 

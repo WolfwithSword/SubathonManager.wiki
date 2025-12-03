@@ -1,6 +1,4 @@
-﻿# Installation
-
-[Download the latest](https://github.com/WolfwithSword/SubathonManager/releases/latest) 
+﻿[Download the latest](https://github.com/WolfwithSword/SubathonManager/releases/latest) 
 zip file and extract to a location of your choosing. 
 
 # Updating 

@@ -1,6 +1,4 @@
-﻿# Usage
-
-## Home
+﻿## Home
 
 ### Subathon Controls
 

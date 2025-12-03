@@ -1,6 +1,4 @@
-﻿# Development
-
-## Local Setup
+﻿## Local Setup
 
 Open the solution project in your IDE of choice and install the
 dependencies and resolve the project using 
