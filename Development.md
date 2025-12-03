@@ -9,6 +9,14 @@ dependencies and resolve the project using
 When you build and run locally through your IDE, 
 you should be running `SubathonManager.UI` as the main project.
 
+## Design
+
+The design is documented in this [drawio diagram](docs/SubathonManager%20Design.drawio).
+
+It contains the overall flow, flow per service, db organization, enums, config, and websocket data.
+
+If you make any new changes that require updates to the design, detail them in your pull requests such that we can update it in the source.
+
 ## Issues and Feature Requests
 
 Please submit a github issue if you have a bug or feature request. 
