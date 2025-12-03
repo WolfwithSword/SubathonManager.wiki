@@ -7,7 +7,9 @@ Use the sidebar or links below to navigate:
 - [Installation](Installation)
 - [Usage](Usage)
 - [Configuration](Configuration)
-- [[Developer-Resources]]
+- [Widget Development](Widget-Development)
+- [Development](Development)
+- [Credits](Credits)
 
 If you need any help, ask a question, or other, feel free to reach out to me on Discord or make a [Discussion](https://github.com/WolfwithSword/SubathonManager/discussions) or 
 [Issue](https://github.com/WolfwithSword/SubathonManager/discussions) on the main GitHub.
