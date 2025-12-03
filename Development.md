@@ -11,7 +11,7 @@ you should be running `SubathonManager.UI` as the main project.
 
 ## Design
 
-The design is documented in this [drawio diagram](docs/SubathonManager%20Design.drawio).
+The design is documented in this [drawio diagram](docs/SubathonManager%20Design.drawio?raw=1).
 
 It contains the overall flow, flow per service, db organization, enums, config, and websocket data.
 

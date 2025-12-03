@@ -4,12 +4,12 @@ Welcome to the **Subathon Manager Wiki**!
 
 Use the sidebar or links below to navigate:
 
-- [Installation](Installation.md)
-- [Usage](Usage.md)
-- [Configuration](Configuration.md)
-- [Widget Development](Widget-Development.md)
-- [Development](Development.md)
-- [Credits](Credits.md)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Configuration](Configuration)
+- [Widget Development](Widget-Development)
+- [Development](Development)
+- [Credits](Credits)
 
 If you need any help, ask a question, or other, feel free to reach out to me on Discord or make a [Discussion](https://github.com/WolfwithSword/SubathonManager/discussions) or 
 [Issue](https://github.com/WolfwithSword/SubathonManager/discussions) on the main GitHub.

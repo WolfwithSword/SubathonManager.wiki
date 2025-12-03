@@ -149,11 +149,11 @@ To save changes to your list, click Save Changes.
 
 ## Settings
 
-See [Configuration](Configuration.md)
+See [Configuration](Configuration)
 
 ## Chat Commands
 
-See [Configuration](Configuration.md) for the command names.
+See [Configuration](Configuration) for the command names.
 
 <details>
 <summary>Points Commands</summary>
