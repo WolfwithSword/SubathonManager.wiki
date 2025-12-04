@@ -24,7 +24,7 @@ You can import any scripts, css, fonts, etc you want. But only local CSS files w
 
 In your widget's HTML file, you can apply some metadata at the top to pre-define a few values.
 
-At the moment, only Width and Height are used, but you can put anything here for documentation as well.
+At the moment, only Width and Height are used for widgets, but you can put anything here for documentation as well.
 
 ```html
 <!--
@@ -33,6 +33,49 @@ Width:520
 Height:130
 END_WIDGET_META
 -->
+```
+
+#### JS Variable Injection
+
+However, you can also specify javascript variables to inject.
+
+Any value in the metadata that contains a single `.` will be attempted to parse into `<variablen_name>.<variable_type>`, where type must be one of the following:
+
+- Int
+- String
+- Float
+- StringList
+- EventTypeList
+  - A comma separated list of valid [event_types](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventType.cs). Except Command/Unknown.
+  - This is equivalent to StringList, except it validates it against SubathonEventTypes, and can be selected via checkboxes in the UI.
+
+A full list of valid data types can be found [here](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/WidgetVariableType.cs).
+
+Any data that follows this pattern in the metadata and is valid will be injected as a `const` at the start of each widget. If a float or int fails to be validated, it will be treated as a String. Anything else used but not supported will also be treated as a String. If the line starts with a special character/symbol, it will be ignored.
+
+For example:
+```html
+
+<!--
+WIDGET_META
+Width:520
+Height:130
+applicableEvents.EventTypeList:TwitchSub,TwitchGiftSub,TwitchCheer
+pointsName.String:subpoints
+secondsToDisplay.Int:5
+//test.String:Hello World
+#test2.Float:-4.5
+END_WIDGET_META
+-->
+```
+
+Will produce
+```html
+<script>
+  const applicableEvents = ["TwitchSub", "TwitchGiftSub", "TwitchCheer"];
+  const pointsName = "subpoints";
+  const secondsToDisplay = 5;
+</script>
 ```
 
 ### CSS

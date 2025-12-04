@@ -9,6 +9,8 @@ Use the sidebar or links below to navigate:
 - [Development](Development)
 - [Credits](Credits)
 
+For documentation on the existing preset widget collections or view examples, [check out these posts](https://github.com/WolfwithSword/SubathonManager/discussions/categories/demos).
+
 If you need any help, ask a question, or other, feel free to reach out to me on Discord or make a [Discussion](https://github.com/WolfwithSword/SubathonManager/discussions) or 
 [Issue](https://github.com/WolfwithSword/SubathonManager/discussions) on the main GitHub.
 
