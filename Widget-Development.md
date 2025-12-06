@@ -48,6 +48,8 @@ Any value in the metadata that contains a single `.` will be attempted to parse 
 - EventTypeList
   - A comma separated list of valid [event_types](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventType.cs). Except Command/Unknown.
   - This is equivalent to StringList, except it validates it against SubathonEventTypes, and can be selected via checkboxes in the UI.
+- Boolean
+  - This will be a checkbox in the UI configuration
 
 A full list of valid data types can be found [here](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/WidgetVariableType.cs).
 
@@ -65,6 +67,7 @@ pointsName.String:subpoints
 secondsToDisplay.Int:5
 //test.String:Hello World
 #test2.Float:-4.5
+showCompleted.Boolean:True
 END_WIDGET_META
 -->
 ```
@@ -75,6 +78,7 @@ Will produce
   const applicableEvents = ["TwitchSub", "TwitchGiftSub", "TwitchCheer"];
   const pointsName = "subpoints";
   const secondsToDisplay = 5;
+  const showCompleted = true;
 </script>
 ```
 
