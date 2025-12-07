@@ -36,7 +36,7 @@ Click connect to link your Twitch account. Once authenticated, it will display y
 <details>
 <summary>Values</summary>
 <ul>
-<li><b>Cheers/Bits</b>: Seconds per 100 bits, points per 100 bits (rounded)</li>
+<li><b>Cheers/Bits</b>: Seconds per 100 bits, points per 100 bits (rounded). Includes powerups and combos</li>
 <li><b>Raids</b>: Seconds per viewer, points per raid</li>
 <li><b>Follows</b>: Seconds per follow, points per follow</li>
 <li><b>Subs</b>: For T1, T2, T3, seconds and points per sub. Prime counts as T1</li>
