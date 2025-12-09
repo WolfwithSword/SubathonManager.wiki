@@ -7,6 +7,7 @@ Use the sidebar or links below to navigate:
 - [Configuration](Configuration)
 - [Widget Development](Widget-Development)
 - [Development](Development)
+  - [Design](Design)
 - [Credits](Credits)
 
 For documentation on the existing preset widget collections or view examples, [check out these posts](https://github.com/WolfwithSword/SubathonManager/discussions/categories/demos).
