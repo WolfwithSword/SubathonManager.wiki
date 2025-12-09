@@ -111,6 +111,8 @@ The following functions are required only if you want their associated data in y
   - data.type: 'goal_completed'
 - [handleSubathonDisconnect](#handlesubathondisconnect)
 
+See [here](Design#overlay-websocket-data) for tables regarding their data.
+
 ### handleSubathonUpdate
 This function will be updated very frequently.
 
