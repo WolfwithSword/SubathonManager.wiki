@@ -11,6 +11,8 @@ you should be running `SubathonManager.UI` as the main project.
 
 The design is documented in this [drawio diagram](docs/SubathonManager%20Design.drawio). Right-click the link and select "save lined content as" to download.
 
+You can view renders of the diagram [here](Design).
+
 It contains the overall flow, flow per service, db organization, enums, config, and websocket data.
 
 If you make any new changes that require updates to the design, detail them in your pull requests such that we can update it in the source.

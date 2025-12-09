@@ -46,12 +46,12 @@ Any value in the metadata that contains a single `.` will be attempted to parse 
 - Float
 - StringList
 - EventTypeList
-  - A comma separated list of valid [event_types](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventType.cs). Except Command/Unknown.
+  - A comma separated list of valid [event_types](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventType.cs) ([Alternate view](Design#enums)). Except Command/Unknown.
   - This is equivalent to StringList, except it validates it against SubathonEventTypes, and can be selected via checkboxes in the UI.
 - Boolean
   - This will be a checkbox in the UI configuration
 
-A full list of valid data types can be found [here](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/WidgetVariableType.cs).
+A full list of valid data types can be found [here](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/WidgetVariableType.cs) or [here under WidgetVariableType](Design#enums).
 
 Any data that follows this pattern in the metadata and is valid will be injected as a `const` at the start of each widget. If a float or int fails to be validated, it will be treated as a String. Anything else used but not supported will also be treated as a String. If the line starts with a special character/symbol, it will be ignored.
 
@@ -165,6 +165,7 @@ Types
 - [event_type](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventType.cs)
 - [source](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventSource.cs)
 - [command](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonCommandType.cs)
+- [Alternative Views for each](Design#enums)
 
 #### Notes
 For event `TwitchHypeTrain`, it will send an event with the following:
