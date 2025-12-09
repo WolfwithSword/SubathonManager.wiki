@@ -153,7 +153,7 @@ See [Configuration](Configuration)
 
 ## Chat Commands
 
-See [Configuration](Configuration) for the command names.
+See [Configuration](Configuration#chat-commands) for the command names.
 
 <details>
 <summary>Points Commands</summary>
@@ -196,3 +196,7 @@ Format for SetMultiplier: <code>#xt</code> multiplier for just Time, <code>#xp</
   <li><b>Refresh Overlays</b>: Refresh *all* active browser overlays</li>
 </ul>
 </details>
+
+## External Commands
+
+See [Development - External Commands](Development#external-commands)

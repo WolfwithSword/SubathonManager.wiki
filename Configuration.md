@@ -39,8 +39,10 @@ Click connect to link your Twitch account. Once authenticated, it will display y
 <li><b>Cheers/Bits</b>: Seconds per 100 bits, points per 100 bits (rounded). Includes powerups and combos</li>
 <li><b>Raids</b>: Seconds per viewer, points per raid</li>
 <li><b>Follows</b>: Seconds per follow, points per follow</li>
+<li><b>Charity Donations</b>: Seconds per 1$, points per 1$ (rounded down). 1$ of Default Currency after conversion.</li>
 <li><b>Subs</b>: For T1, T2, T3, seconds and points per sub. Prime counts as T1</li>
 <li><b>Gift Subs</b>: For T1, T2, T3, seconds and points per sub gifted</li>
+<li><b>Hype Trains</b>: Checkbox to enable auto-multiplier on hype-train. Starts a new one with Multiplier, Time, Points settings speified if one is not active. On End, will end multiplier.</li>
 </ul>
 </details>
 
@@ -71,6 +73,31 @@ Go to [your dashboard](https://streamelements.com/dashboard/account/channels) an
 ## StreamLabs
 
 Go to [your dashboard API Settings](https://streamlabs.com/dashboard#/settings/api-settings), go to **API Tokens** and copy your **Socket API Token**, paste it in and click connect.
+
+<details>
+<summary>Values</summary>
+<ul>
+<li><b>Donations</b>: Seconds per 1$, Points per 1$ (rounded down). 1$ of Default Currency after conversion.</li>
+</ul>
+</details>
+
+## KoFi
+
+KoFi setup requires Streamer.Bot. Clicking the `setup` button will bring you to the [following guide](https://github.com/WolfwithSword/SubathonManager/discussions/108) for connecting KoFi to Streamer.Bot, as well as how to set up the actions.
+
+<details>
+<summary>Values</summary>
+<ul>
+<li><b>Donations</b>: Seconds per 1$, Points per 1$ (rounded down). 1$ of Default Currency after conversion.</li>
+<li><b>Memberships</b>: Seconds and points per membership. Add more by clicking <b>Add Membership Tier</b> button. The name must match the tier name from KoFi to function.</li>
+</ul>
+</details>
+
+## External Generic Services
+
+Generic external services can be configured to push both Subs and Donations. Subs require values in their POST body, but Donations can be configured per converted currency dollar unit here.
+
+See [Development](Development#external-services) for details.
 
 <details>
 <summary>Values</summary>

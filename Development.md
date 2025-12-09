@@ -43,3 +43,61 @@ We would like to have a diverse set of presets in the base project,
 but also want to avoid bloating it for users. Eventually,
 we may create a list of overlays linked within the wiki here. 
 So submit an issue or discussion for these! We'd love to see them.
+
+## External Services
+
+We support external services that are not native to be integrated into the Subathon Manager.
+
+Specifically, external commands, ExternalDonation's, and ExternalSub's.
+
+### External Commands
+
+`POST /api/data/control`
+
+```json
+{
+    "user": "name", // string, optional. Defaults to "External"
+    "command": "CommandName", // string, must match a SubathonCommandType Enum Name. Required.
+    "message": "", // string, command parameters or empty - required.
+    "type": "Command" // required
+}
+```
+
+The commands will be processed through the CommandService, so formatting for `message` parameters will be the exact same as if it were from a Twitch or Youtube Chat command. See [Usage - Commands](Usage#chat-commands) for details.
+
+### ExternalDonation
+
+`POST /api/data/control`
+```json
+{
+    "user": "name", // string, optional. Defaults to "External"
+    "currency": "USD", // string. any valid 3 char currency code. Required.
+    "amount": "12.34", // float as string. Required.
+    "type": "ExternalDonation", // required
+    "id": "5fa57900-a69d-4944-9ff1-64c25801fb62" // guid. optional - if you want to persist a unique guid from your service.
+}
+
+```
+
+External donations are accepted and will follow the configuration value for seconds/points per dollar unit of default currency after conversion. Exception to configuration value will be certain overrides, such as KoFiDonation.
+
+`user` of "SYSTEM" will treat it as a Simulated event source instead of External.
+
+### ExternalSub
+
+`POST /api/data/control`
+```json
+{
+    "user": "name", // string, optional. Defaults to "External"
+    "amount": 1, // int, optional. Default 1. This is number of "subs". Like if it were a mass gift of subs.
+    "value": "Tier 1", // string, optional. Will be used for logging and informational display reasons. If empty, will be "External".
+    "seconds": 60, // int. Required. Can be 0. How many seconds should this event add?
+    "points": 1, // int. Required, Can be 0. How many points should this event add?
+    "type": "ExternalSub", // required
+    "id": "5fa57900-a69d-4944-9ff1-64c25801fb62" // guid. optional - if you want to persist a unique guid from your service.
+}
+```
+
+External subscriptions or memberships are accepted. They will require (unless exception, such as KoFiSub override) seconds to add and points to add to be supplied, as no in-app configuration exists. It will be affected by active multipliers.
+
+`user` of "SYSTEM" will treat it as a Simulated event source instead of External.

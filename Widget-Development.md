@@ -166,6 +166,15 @@ Types
 - [source](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventSource.cs)
 - [command](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonCommandType.cs)
 
+#### Notes
+For event `TwitchHypeTrain`, it will send an event with the following:
+- seconds_added, points_added of 0
+- value of `end`, `progress`, `start` (or `start ...` with multiplier details if it started one).
+- amount will be current hype train level. Progress sends only when level increases.
+- user will be your twitch username
+
+It is intended to be used separately frtom other types of events, to help you know when a hype train is active and its current level. Events are sent regardless of auto-multiplier setting, only `start` value is modified if enabled.
+
 ### handleGoalsUpdate
 
 When the goals list updates, either with new goals, changed goals, or removal of points
