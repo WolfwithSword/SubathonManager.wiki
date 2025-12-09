@@ -1,20 +1,34 @@
 # Overview
-[![Overview of App Design](./docs/SubathonManager_Design-General.svg)](./docs/SubathonManager_Design-General.svg)
+<a href="./docs/SubathonManager_Design-General.svg" target="_blank">
+  <img src="./docs/SubathonManager_Design-General.svg" alt="Overview of App Design" />
+</a>
 
 # Services
-[![Services](./docs/SubathonManager_Design-Services.svg)](./docs/SubathonManager_Design-Services.svg)
+<a href="./docs/SubathonManager_Design-Services.svg" target="_blank">
+  <img src="./docs/SubathonManager_Design-Services.svg" alt="Services" />
+</a>
 
 # Config
-[![Config](./docs/SubathonManager_Design-Config.svg)](./docs/SubathonManager_Design-Config.svg)
+<a href="./docs/SubathonManager_Design-Config.svg" target="_blank">
+  <img src="./docs/SubathonManager_Design-Config.svg" alt="Config" />
+</a>
 
 # Database Models
-[![Models](./docs/SubathonManager_Design-Database-Models.svg)](./docs/SubathonManager_Design-Database-Models.svg)
+<a href="./docs/SubathonManager_Design-Database-Models.svg" target="_blank">
+  <img src="./docs/SubathonManager_Design-Database-Models.svg" alt="Models" />
+</a>
 
 # Enums
-[![Enums](./docs/SubathonManager_Design-Enums.svg)](./docs/SubathonManager_Design-Enums.svg)
+<a href="./docs/SubathonManager_Design-Enums.svg" target="_blank">
+  <img src="./docs/SubathonManager_Design-Enums.svg" alt="Enums" />
+</a>
 
 # Events
-[![Events](./docs/SubathonManager_Design-Events.svg)](./docs/SubathonManager_Design-Events.svg)
+<a href="./docs/SubathonManager_Design-Events.svg" target="_blank">
+  <img src="./docs/SubathonManager_Design-Events.svg" alt="Events" />
+</a>
 
 # Overlay Websocket Data
-[![Overlay Websockets](./docs/SubathonManager_Design-Overlay-Websocket-Data.svg)](./docs/SubathonManager_Design-Overlay-Websocket-Data.svg)
+<a href="./docs/SubathonManager_Design-Overlay-Websocket-Data.svg" target="_blank">
+  <img src="./docs/SubathonManager_Design-Overlay-Websocket-Data.svg" alt="Overlay Websockets" />
+</a>
