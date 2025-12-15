@@ -1,4 +1,4 @@
-<mxfile host="embed.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 OPR/124.0.0.0" version="29.2.4" pages="7">
+<mxfile host="embed.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 OPR/124.0.0.0" version="29.2.7" pages="7">
   <diagram id="hoYjUU0rD2qPPdfrv9_W" name="General">
     <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
@@ -2133,6 +2133,15 @@
         <mxCell id="Ang0C2MIbDsdt9duRbA0-1" parent="otLXdNOkkqG87clJJcms-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Boolean" vertex="1">
           <mxGeometry height="30" width="260" y="180" as="geometry" />
         </mxCell>
+        <mxCell id="6yfdUry0EBnWv84xEReN-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="GoalsType" vertex="1">
+          <mxGeometry height="90" width="260" x="295" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="6yfdUry0EBnWv84xEReN-2" parent="6yfdUry0EBnWv84xEReN-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Points" vertex="1">
+          <mxGeometry height="30" width="260" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="6yfdUry0EBnWv84xEReN-3" parent="6yfdUry0EBnWv84xEReN-1" style="text;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;gradientColor=#ea6b66;" value="Money" vertex="1">
+          <mxGeometry height="30" width="260" y="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
@@ -2152,7 +2161,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-4" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="SubathonGoalSet" vertex="1">
-          <mxGeometry height="145" width="210" x="855" y="53" as="geometry" />
+          <mxGeometry height="175" width="210" x="855" y="53" as="geometry" />
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-5" parent="ladB7DTz_QoYTKtm-RlV-4" style="text;strokeColor=#3A5431;fillColor=#6d8764;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontColor=#ffffff;" value="Id:Guid" vertex="1">
           <mxGeometry height="30" width="210" y="25" as="geometry" />
@@ -2166,8 +2175,11 @@
         <mxCell id="ladB7DTz_QoYTKtm-RlV-8" parent="ladB7DTz_QoYTKtm-RlV-4" style="text;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Goals:List&amp;lt;SubathonGoal&amp;gt;" vertex="1">
           <mxGeometry height="30" width="210" y="115" as="geometry" />
         </mxCell>
+        <mxCell id="KuGnvuZyk7MdYC3gGZpU-4" parent="ladB7DTz_QoYTKtm-RlV-4" style="text;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;" value="Type: &lt;a href=&quot;data:page/id,YKVmR0vHRuFck_WX-PmZ&quot;&gt;&lt;i&gt;GoalsType&lt;/i&gt;&lt;/a&gt;" vertex="1">
+          <mxGeometry height="30" width="210" y="145" as="geometry" />
+        </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-9" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="SubathonGoal" vertex="1">
-          <mxGeometry height="145" width="210" x="1145" y="50" as="geometry" />
+          <mxGeometry height="175" width="210" x="1145" y="50" as="geometry" />
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-10" parent="ladB7DTz_QoYTKtm-RlV-9" style="text;strokeColor=#3A5431;fillColor=#6d8764;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontColor=#ffffff;" value="Id:Guid" vertex="1">
           <mxGeometry height="30" width="210" y="25" as="geometry" />
@@ -2180,6 +2192,9 @@
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-13" parent="ladB7DTz_QoYTKtm-RlV-9" style="text;strokeColor=#C73500;fillColor=#fa6800;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontColor=#000000;" value="GoalSetId:Guid" vertex="1">
           <mxGeometry height="30" width="210" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="KuGnvuZyk7MdYC3gGZpU-3" parent="ladB7DTz_QoYTKtm-RlV-9" style="text;strokeColor=#b85450;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;gradientColor=#ea6b66;" value="Money: double" vertex="1">
+          <mxGeometry height="30" width="210" y="145" as="geometry" />
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-14" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Route" vertex="1">
           <mxGeometry height="235" width="210" x="850" y="453" as="geometry" />
@@ -2295,7 +2310,7 @@
           <mxGeometry height="30" width="210" y="115" as="geometry" />
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-48" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="SubathonData" vertex="1">
-          <mxGeometry height="295" width="210" x="200" y="53" as="geometry" />
+          <mxGeometry height="355" width="210" x="200" y="53" as="geometry" />
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-49" parent="ladB7DTz_QoYTKtm-RlV-48" style="text;strokeColor=#3A5431;fillColor=#6d8764;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontColor=#ffffff;" value="Id:Guid" vertex="1">
           <mxGeometry height="30" width="210" y="25" as="geometry" />
@@ -2323,6 +2338,12 @@
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-57" parent="ladB7DTz_QoYTKtm-RlV-48" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="IsActive: bool" vertex="1">
           <mxGeometry height="30" width="210" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="KuGnvuZyk7MdYC3gGZpU-2" parent="ladB7DTz_QoYTKtm-RlV-48" style="text;strokeColor=#b85450;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;gradientColor=#ea6b66;" value="Currency: string" vertex="1">
+          <mxGeometry height="30" width="210" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="KuGnvuZyk7MdYC3gGZpU-1" parent="ladB7DTz_QoYTKtm-RlV-48" style="text;strokeColor=#b85450;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;gradientColor=#ea6b66;" value="MoneySum: double" vertex="1">
+          <mxGeometry height="30" width="210" y="325" as="geometry" />
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-58" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="Multiplier" vertex="1">
           <mxGeometry height="265" width="210" x="490" y="53" as="geometry" />
@@ -2360,7 +2381,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-67" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=25;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="SubathonEvent" vertex="1">
-          <mxGeometry height="535" width="210" x="200" y="363" as="geometry" />
+          <mxGeometry height="535" width="210" x="200" y="490" as="geometry" />
         </mxCell>
         <mxCell id="ladB7DTz_QoYTKtm-RlV-68" parent="ladB7DTz_QoYTKtm-RlV-67" style="text;strokeColor=#3A5431;fillColor=#6d8764;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontColor=#ffffff;" value="Id:Guid" vertex="1">
           <mxGeometry height="30" width="210" y="25" as="geometry" />
@@ -2653,6 +2674,12 @@
           <mxGeometry height="60" width="140" x="210" y="320" as="geometry" />
         </mxCell>
         <mxCell id="WW6OFYjnIDGLCEgzYKiM-4" parent="WW6OFYjnIDGLCEgzYKiM-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Primary" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BPBIZtnfSsk2faB94TwS-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="App" vertex="1">
+          <mxGeometry height="60" width="140" x="50" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="BPBIZtnfSsk2faB94TwS-2" parent="BPBIZtnfSsk2faB94TwS-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="Theme" vertex="1">
           <mxGeometry height="30" width="140" y="30" as="geometry" />
         </mxCell>
       </root>
