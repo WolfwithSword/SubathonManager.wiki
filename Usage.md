@@ -187,6 +187,14 @@ Format for SetMultiplier: <code>#xt</code> multiplier for just Time, <code>#xp</
 </details>
 
 <details>
+<summary>Money Commands</summary>
+<ul>
+  <li><b>AddMoney</b>: Add money, does not affect time. Requires a currency. Ex <code>!addpts 10.15 CAD</code></li>
+  <li><b>SubtractMoney</b>: Remove money. Requires a currency Ex <code>!subtractmoney 10 USD</code></li>
+</ul>
+</details>
+
+<details>
 <summary>Other Commands</summary>
 <ul>
   <li><b>Lock</b>: Lock the subathon, preventing new events from contributing</li>

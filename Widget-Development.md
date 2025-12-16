@@ -138,7 +138,10 @@ lock/unlock status, pause/resume status, and multiplier values.
   "multiplier_seconds_total": int, // 0 if inactive or no duration set 
   "multiplier_seconds_remaining": int, // 0 if inactive or no duration set or duration ended
   "total_seconds_elapsed": int, // total seconds ever elapsed when unpaused
-  "total_seconds_added":  int // total seconds ever added to timer
+  "total_seconds_added":  int, // total seconds ever added to timer
+  "currency": string, // current primary currency
+  "rounded_money": double, // rounded (floor) sum of all money donations, converted to primary currency
+  "fractional_money": double // rounded to 2 decimal spaces sum of all money donations, converted to primary currency
 }
 ```
 
@@ -185,16 +188,17 @@ When the goals list updates, either with new goals, changed goals, or removal of
 ```json
 {
     "type": "goals_list",
-    "points": int, // current points of the subathon
+    "points": long, // current points of the subathon, or rounded (floor) of sum of real money donations if Money goals_type
     "goals": [
       // ... for each goal in all goals
       {
           "text": string, // goal text
-          "points":  int, // points for the goal
+          "points":  long, // points for the goal
           "completed": bool // is it completed based on subathong points?
       }
       // ...
-    ]
+    ],
+    "goals_type": string // Points or Money
 }
 ```
 
@@ -206,8 +210,8 @@ Whenever a new goal is completed (and unchanged from current list)
 {
     "type": "goal_completed",
     "goal_text":  string,
-    "goal_points":  int, // points for the goal
-    "points": int // current points of the subathon at time of completion
+    "goal_points":  long, // points for the goal
+    "points": long // current points of the subathon at time of completion, or rounded (floor) of sum of real money donations if Money goals_type
 }
 ```
 
