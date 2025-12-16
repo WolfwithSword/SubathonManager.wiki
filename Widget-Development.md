@@ -198,9 +198,11 @@ When the goals list updates, either with new goals, changed goals, or removal of
       }
       // ...
     ],
-    "goals_type": string // Points or Money
+    "goals_type": string/goals_type //  Points or Money
 }
 ```
+Types
+- [goals_type](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/GoalsType.cs)
 
 ### handleGoalCompleted
 
