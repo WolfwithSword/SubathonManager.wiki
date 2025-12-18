@@ -132,13 +132,14 @@ lock/unlock status, pause/resume status, and multiplier values.
   "total_points":  int,
   "is_paused":  bool,
   "is_locked":  bool,
+  "is_reversed": bool,
   "multiplier_points":  float, // 1 = multiplier inactive for points
   "multiplier_time":  float, // 1 = multiplier inactive for time
   "multiplier_start_time": timestamp or null,
   "multiplier_seconds_total": int, // 0 if inactive or no duration set 
   "multiplier_seconds_remaining": int, // 0 if inactive or no duration set or duration ended
-  "total_seconds_elapsed": int, // total seconds ever elapsed when unpaused
-  "total_seconds_added":  int, // total seconds ever added to timer
+  "total_seconds_elapsed": int, // total seconds ever elapsed when unpaused. Will not be correct if ever reset time during reverse subathon.
+  "total_seconds_added":  int, // total seconds ever added to timer. Will not be correct if ever reset time during normal subathon.
   "currency": string, // current primary currency
   "rounded_money": double, // rounded (floor) sum of all money donations, converted to primary currency
   "fractional_money": double // rounded to 2 decimal spaces sum of all money donations, converted to primary currency
@@ -162,7 +163,8 @@ this data is pushed.
     "amount": int,  // For gift subs, will be number of subs. Otherwise, usually 1
     "currency": string, // currency of donations, or type such as "sub", "bits"
     "command":  string, // if event_type was a Command, which command
-    "event_timestamp": datetime // timestamp of event triggering
+    "event_timestamp": datetime, // timestamp of event triggering
+    "reversed": bool // if true, seconds were "removed" during a reverse subathon. Null/False is normal.
 }
 ```
 

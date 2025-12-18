@@ -5,7 +5,8 @@
 
 <details>
 <summary>Subathon & Time Management</summary>
-In this section, you can create a new subathon with an initial time set.
+
+In this section, you can create a new subathon with an initial time set by clicking the `start new subathon` button. You can also specify if it is a __reverse subathon__ in the popup, which if true, will make the timer tick up, but all events will reduce time instead.
 
 In addition to viewing what the current timer value is, you can also toggle **pausing** and **locking** the subathon.
 

@@ -4,6 +4,9 @@
 # Services
 [![Services](./docs/SubathonManager_Design-Services.svg)](./docs/SubathonManager_Design-Services.svg)
 
+# Integrations
+[![Integrations](./docs/SubathonManager_Design-Integrations.svg)]
+
 # Config
 [![Config](./docs/SubathonManager_Design-Config.svg)](./docs/SubathonManager_Design-Config.svg)
 

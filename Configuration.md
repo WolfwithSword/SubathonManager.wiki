@@ -36,7 +36,7 @@ Click connect to link your Twitch account. Once authenticated, it will display y
 <details>
 <summary>Values</summary>
 <ul>
-<li><b>Cheers/Bits</b>: Seconds per 100 bits, points per 100 bits (rounded). Includes powerups and combos</li>
+<li><b>Cheers/Bits</b>: Seconds per 100 bits, points per 100 bits (rounded). Includes powerups and combos. Checkbox to allow Bits to count toward Donation Sum</li>
 <li><b>Raids</b>: Seconds per viewer, points per raid</li>
 <li><b>Follows</b>: Seconds per follow, points per follow</li>
 <li><b>Charity Donations</b>: Seconds per 1$, points per 1$ (rounded down). 1$ of Default Currency after conversion.</li>
