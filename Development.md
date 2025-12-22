@@ -103,3 +103,144 @@ External donations are accepted and will follow the configuration value for seco
 External subscriptions or memberships are accepted. They will require (unless exception, such as KoFiSub override) seconds to add and points to add to be supplied, as no in-app configuration exists. It will be affected by active multipliers.
 
 `user` of "SYSTEM" will treat it as a Simulated event source instead of External.
+
+## Config Management
+
+We support a way to remotely fetch and reconfigure the seconds or points of most EventTypes.
+
+`GET /api/data/values`
+
+```json
+[
+  {
+    "eventType": "TwitchSub",
+    "source": "Twitch",
+    "meta": "1000",
+    "seconds": 60,
+    "points": 1
+  },
+  {
+    "eventType": "TwitchSub",
+    "source": "Twitch",
+    "meta": "2000",
+    "seconds": 120,
+    "points": 2
+  }
+  //...
+]
+```
+
+Will return *all* subathon values that have a points or seconds configuration, along with their source and meta data.
+
+The format it comes in will also be used to send PATCH/POST/PUT requests to update it. 
+
+`PATCH /api/data/values`
+
+`POST`
+
+`PUT`
+
+**payload**
+```json
+[
+  {
+    "eventType": "TwitchSub",
+    "source": "Twitch",
+    "meta": "1000",
+    "seconds": 20,
+    "points": 1
+  }
+]
+```
+
+You can send any number of values to update, and it will only modify those provided. Seconds or Points can be absent (but one must be present) - absent on will not be updated.
+
+Meta must be included, but for most will be an empty string. It is primarily for Subs/Memberships that have a tier name/value.
+
+EventType and Source are required.
+
+Any changes done via the remote PATCH will be logged (depending on configuration) to the Error log Webhook URL (ignore the name).
+
+## Other 
+
+### Amounts
+`GET /api/data/amounts`
+
+View a summary of all event amounts that have come in, such as number of subs of X type, total dollars per currency, etc.
+
+All events properly processed by the subathon. It will be split with "real" and "simulated"/"system" events.
+
+Partial example - it only shows value things that have come in.
+```json
+{
+  "simulated": {
+    "DonationAdjustment": {
+      "CAD": -138990
+    },
+    "TwitchCheer": 15300,
+    "TwitchCharityDonation": {
+      "CAD": 310
+    },
+    "TwitchSub": {
+      "T1": 100
+    },
+    "TwitchGiftSub": {
+      "T1": 1595,
+      "T2": 240,
+      "T3": 50
+    },
+    "TwitchRaid": {
+      "count": 2,
+      "total_viewers": 50
+    },
+    "YouTubeSuperChat": {
+      "CAD": 20
+    },
+    "YouTubeMembership": {
+      "DEFAULT": 1
+    },
+    "YouTubeGiftMembership": {
+      "DEFAULT": 199
+    }
+  },
+  "real": {
+    "TwitchFollow": 1,
+    "ExternalDonation": {
+      "USD": 119057.12
+    }
+  }
+}
+```
+
+### Status
+`GET /api/data/status`
+
+Get the current status of the subathon.
+
+Ex
+
+```json
+{
+  "millis_cumulated": 2231441768,
+  "millis_elapsed": 11652000,
+  "millis_remaining": 2219789768,
+  "total_seconds": 2219789,
+  "days": 25,
+  "hours": 16,
+  "minutes": 36,
+  "seconds": 29,
+  "points": 2754,
+  "is_paused": true,
+  "is_locked": false,
+  "is_reversed": false,
+  "multiplier": {
+    "running": false,
+    "apply_points": false,
+    "apply_time": false,
+    "is_from_hypetrain": false,
+    "started_at": "2025-12-21T18:05:06.9150335",
+    "duration_seconds": 0,
+    "duration_remaining_seconds": 0
+  }
+}
+```

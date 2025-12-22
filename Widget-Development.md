@@ -50,10 +50,18 @@ Any value in the metadata that contains a single `.` will be attempted to parse 
   - This is equivalent to StringList, except it validates it against SubathonEventTypes, and can be selected via checkboxes in the UI.
 - Boolean
   - This will be a checkbox in the UI configuration
+- StringSelect
+  - A list of strings, comma separated. The user can select one of them as the string value. Default, it will select the first item in the list.
+- Percent
+  - An integer clamped between 0 and 100, inclusive.
+- EventTypeSelect
+  - Allows selection from a list of EventTypes, but only those which provide a base configurable time/points values.
 
 A full list of valid data types can be found [here](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/WidgetVariableType.cs) or [here under WidgetVariableType](Design#enums).
 
 Any data that follows this pattern in the metadata and is valid will be injected as a `const` at the start of each widget. If a float or int fails to be validated, it will be treated as a String. Anything else used but not supported will also be treated as a String. If the line starts with a special character/symbol, it will be ignored.
+
+Anything where the value is in all capitals `NONE` will be treated as an empty string. This is not applicable for EventTypeList.
 
 For example:
 ```html
@@ -68,6 +76,8 @@ secondsToDisplay.Int:5
 //test.String:Hello World
 #test2.Float:-4.5
 showCompleted.Boolean:True
+mySelect.StringSelect:Seconds,Points
+myEvent.EventTypeSelect:NONE
 END_WIDGET_META
 -->
 ```
@@ -79,6 +89,8 @@ Will produce
   const pointsName = "subpoints";
   const secondsToDisplay = 5;
   const showCompleted = true;
+  const mySelect = "Seconds";
+  const myEvent = ""; // May be selected in UI. Could be "TwitchSub";
 </script>
 ```
 
@@ -110,6 +122,8 @@ The following functions are required only if you want their associated data in y
 - [handleGoalCompleted(data)](#handlegoalcompleted)
   - data.type: 'goal_completed'
 - [handleSubathonDisconnect](#handlesubathondisconnect)
+- [handleValueConfig](#handleValueConfig)
+  - data.type: 'value_config'
 
 See [here](Design#overlay-websocket-data) for tables regarding their data.
 
@@ -225,6 +239,33 @@ Triggers whenever the socket disconnects from SubathonManager.
 
 For reconnections, it will always send initial messages to the other fields, as well as a ping/hello system.
 So you can simply wait for new data where required.
+
+### handleValueConfig
+
+Triggers whenever the subathon values configuration (points, seconds) are updated, either in the UI or remotely via a config patch.
+
+```json
+{
+  "type": "value_config",
+  "data": [
+    {
+      "eventType": "TwitchSub", // eventType
+      "source": "Twitch", // eventSource
+      "meta": "1000", // meta, will be empty string for most
+      "seconds": 60,
+      "points": 1
+    },
+    {
+      "eventType": "TwitchSub",
+      "source": "Twitch",
+      "meta": "2000",
+      "seconds": 120,
+      "points": 2
+    }
+    // ... for each 
+  ]
+}
+```
 
 ## Redistribution
 
