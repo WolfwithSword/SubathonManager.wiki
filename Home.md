@@ -1,4 +1,15 @@
-﻿Welcome to the **Subathon Manager Wiki**!
+﻿
+<img src="https://raw.githubusercontent.com/WolfwithSword/SubathonManager/refs/heads/main/assets/icon.png" width="180" align="left" alt="icon" style="margin-right: 4px; margin-bottom: 8px;"/>
+
+<br/>
+<br/>
+<p style="font-size: 28px;">
+  <strong>Subathon Manager</strong><br/>
+  Welcome to the Wiki!
+</p>
+
+<br clear="left" />
+
 
 Use the sidebar or links below to navigate:
 
