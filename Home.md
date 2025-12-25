@@ -3,7 +3,8 @@
 
 <br/>
 <br/>
-<p style="font-size: 28px;">
+<br/>
+<p style="font-size: 28px !important;">
   <strong>Subathon Manager</strong><br/>
   Welcome to the Wiki!
 </p>
