@@ -5,6 +5,7 @@
 <ul>
 <li><b>Port</b>: The port the webserver runs on for your browser sources</li>
 <li><b>Default Currency</b>: The currency to convert donations to when calculating time/points</li>
+<li><b>Bits-Like as Donation</b>: Whether or not to count Bits from Twitch, Bits/Beets from Blerp, etc, as money donations to count towards the donation sum</li>
 </ul>
 </details>
 
@@ -36,7 +37,7 @@ Click connect to link your Twitch account. Once authenticated, it will display y
 <details>
 <summary>Values</summary>
 <ul>
-<li><b>Cheers/Bits</b>: Seconds per 100 bits, points per 100 bits (rounded). Includes powerups and combos. Checkbox to allow Bits to count toward Donation Sum</li>
+<li><b>Cheers/Bits</b>: Seconds per 100 bits, points per 100 bits (rounded). Includes powerups and combos.</li>
 <li><b>Raids</b>: Seconds per viewer, points per raid</li>
 <li><b>Follows</b>: Seconds per follow, points per follow</li>
 <li><b>Charity Donations</b>: Seconds per 1$, points per 1$ (rounded down). 1$ of Default Currency after conversion.</li>
@@ -78,6 +79,22 @@ Go to [your dashboard API Settings](https://streamlabs.com/dashboard#/settings/a
 <summary>Values</summary>
 <ul>
 <li><b>Donations</b>: Seconds per 1$, Points per 1$ (rounded down). 1$ of Default Currency after conversion.</li>
+</ul>
+</details>
+
+## Chat Extensions
+
+### Blerp
+
+To use Blerp, you need to have the default chat message notifications enabled, as we rely on parsing chat for the blerp account.
+
+Supports both Bits and Beets, for both Twitch and YouTube chats.
+
+<details>
+<summary>Values</summary>
+<ul>
+<li><b>Bits</b>: Seconds per 100, Points per 100 (rounded down). 1$ of Default Currency after conversion. <b>Modifier</b> is the amount that counts towards currency. For example, if you want 80% of the bits to count as money donations, put in 0.8/</li>
+<li><b>Beets</b>: Seconds per 100, Points per 100 (rounded down). 1$ of Default Currency after conversion. <b>Modifier</b> is the amount that counts towards currency. For example, if you want 80% of the beets to count as money donations, put in 0.8/</li>
 </ul>
 </details>
 
