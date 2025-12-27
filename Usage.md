@@ -1,5 +1,8 @@
 ﻿## Home
 
+
+Quick note - if you want to adjust the subathon to be a donothon, that is done by configuring your goals list to be of type "Money" instead of "Points". Even if you have no goals.
+
 ### Subathon Controls
 
 

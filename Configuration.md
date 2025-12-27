@@ -93,8 +93,8 @@ Supports both Bits and Beets, for both Twitch and YouTube chats.
 <details>
 <summary>Values</summary>
 <ul>
-<li><b>Bits</b>: Seconds per 100, Points per 100 (rounded down). 1$ of Default Currency after conversion. <b>Modifier</b> is the amount that counts towards currency. For example, if you want 80% of the bits to count as money donations, put in 0.8/</li>
-<li><b>Beets</b>: Seconds per 100, Points per 100 (rounded down). 1$ of Default Currency after conversion. <b>Modifier</b> is the amount that counts towards currency. For example, if you want 80% of the beets to count as money donations, put in 0.8/</li>
+<li><b>Bits</b>: Seconds per 100, Points per 100 (rounded down). 1$ of Default Currency after conversion. <b>Modifier</b> is the amount that counts towards currency. For example, if you want 80% of the bits to count as money donations, put in 0.8</li>
+<li><b>Beets</b>: Seconds per 100, Points per 100 (rounded down). 1$ of Default Currency after conversion. <b>Modifier</b> is the amount that counts towards currency. For example, if you want 80% of the beets to count as money donations, put in 0.8</li>
 </ul>
 </details>
 
@@ -146,6 +146,7 @@ Log certain events to discord channels.
 <li><b>Error Log URL</b>: Webhook URL to log errors and notices from the application</li>
 <li><b>Event Log URL</b>: Webhook URL to log events for the subathon for audit logging. Sends in batches every minute</li>
 <li><b>Log Simulated Events?</b>: For event logs, log simulated events or not?</li>
+<li><b>Log Patches?</b>: Logs to error url, notify you of any remote patches to your subathon values configuration.</li>
 </ul>
 </details>
 
