@@ -56,6 +56,10 @@ Any value in the metadata that contains a single `.` will be attempted to parse 
   - An integer clamped between 0 and 100, inclusive.
 - EventTypeSelect
   - Allows selection from a list of EventTypes, but only those which provide a base configurable time/points values.
+- AnyFile, ImageFile, SoundFile, VideoFile
+  - Will inject a constant string
+  - In the UI, it will either be empty, an absolute system path, or a relative path from the widget. If absolute path, it will have a prefix `externalPath/` so the backend can resolve it
+  - For setting a default, use `NONE` for empty, or use a relative path. Do not set a default of an absolute path if you intend to share your widget.
 
 A full list of valid data types can be found [here](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/WidgetVariableType.cs) or [here under WidgetVariableType](Design#enums).
 
@@ -78,6 +82,7 @@ secondsToDisplay.Int:5
 showCompleted.Boolean:True
 mySelect.StringSelect:Seconds,Points
 myEvent.EventTypeSelect:NONE
+dinkDonk.SoundFile:./dinkdonk.mp3
 END_WIDGET_META
 -->
 ```
@@ -91,6 +96,7 @@ Will produce
   const showCompleted = true;
   const mySelect = "Seconds";
   const myEvent = ""; // May be selected in UI. Could be "TwitchSub";
+  const dinkDonk = "./dinkdonk.mp3";
 </script>
 ```
 
