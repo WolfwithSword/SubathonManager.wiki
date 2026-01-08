@@ -258,15 +258,15 @@ Triggers whenever the subathon values configuration (points, seconds) are update
       "eventType": "TwitchSub", // eventType
       "source": "Twitch", // eventSource
       "meta": "1000", // meta, will be empty string for most
-      "seconds": 60,
-      "points": 1
+      "seconds": 60, // double
+      "points": 1 // double
     },
     {
       "eventType": "TwitchSub",
       "source": "Twitch",
       "meta": "2000",
-      "seconds": 120,
-      "points": 2
+      "seconds": 120, // double
+      "points": 2 // double
     }
     // ... for each 
   ]
