@@ -24,13 +24,14 @@ You can import any scripts, css, fonts, etc you want. But only local CSS files w
 
 In your widget's HTML file, you can apply some metadata at the top to pre-define a few values.
 
-At the moment, only Width and Height are used for widgets, but you can put anything here for documentation as well.
+At the moment, only Width and Height are used for widgets, and you can set Url to be a link to any info or documentation - it will appear as a clickable button in the editor. Otheriwse, you can put anything here for documentation as well.
 
 ```html
 <!--
 WIDGET_META
 Width:520
 Height:130
+Url:https://example.com
 END_WIDGET_META
 -->
 ```
@@ -60,6 +61,11 @@ Any value in the metadata that contains a single `.` will be attempted to parse 
   - Will inject a constant string
   - In the UI, it will either be empty, an absolute system path, or a relative path from the widget. If absolute path, it will have a prefix `externalPath/` so the backend can resolve it
   - For setting a default, use `NONE` for empty, or use a relative path. Do not set a default of an absolute path if you intend to share your widget.
+- EventSubTypeList
+  - A comma separated list of valid [sub_types](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventSubType.cs) ([Alternate view](Design#enums)). Except CommandLike/Unknown.
+  - Equivalent of a StringList, except it validated against SubathonEventSubTypes, which are bundled/summarized SubathonEventTypes. They are selected via checkboxes in the UI.
+- EventSubTypeSelect
+  - Allows selection from a list of EventSubTypes for a single match.  
 
 A full list of valid data types can be found [here](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/WidgetVariableType.cs) or [here under WidgetVariableType](Design#enums).
 
@@ -75,6 +81,7 @@ WIDGET_META
 Width:520
 Height:130
 applicableEvents.EventTypeList:TwitchSub,TwitchGiftSub,TwitchCheer
+//applicableEvents.EventSubTypeList:SubLike,GiftSubLike,TokenLike
 pointsName.String:subpoints
 secondsToDisplay.Int:5
 //test.String:Hello World
@@ -184,7 +191,8 @@ this data is pushed.
     "currency": string, // currency of donations, or type such as "sub", "bits"
     "command":  string, // if event_type was a Command, which command
     "event_timestamp": datetime, // timestamp of event triggering
-    "reversed": bool // if true, seconds were "removed" during a reverse subathon. Null/False is normal.
+    "reversed": bool, // if true, seconds were "removed" during a reverse subathon. Null/False is normal.
+    "sub_type": string
 }
 ```
 
@@ -192,6 +200,7 @@ Types
 - [event_type](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventType.cs)
 - [source](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventSource.cs)
 - [command](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonCommandType.cs)
+- [sub_type](https://github.com/WolfwithSword/SubathonManager/tree/main/SubathonManager.Core/Enums/SubathonEventSubType.cs)
 - [Alternative Views for each](Design#enums)
 
 #### Notes

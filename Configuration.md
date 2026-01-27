@@ -112,7 +112,7 @@ KoFi setup requires Streamer.Bot. Clicking the `setup` button will bring you to 
 
 ## External Generic Services
 
-Generic external services can be configured to push both Subs and Donations. Subs require values in their POST body, but Donations can be configured per converted currency dollar unit here.
+Generic external services can be configured to push both Subs and Donations. Subs require values in their body, but Donations can be configured per converted currency dollar unit here.
 
 See [Development](Development#external-services) for details.
 

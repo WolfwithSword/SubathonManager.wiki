@@ -50,18 +50,23 @@ So submit an issue or discussion for these! We'd love to see them.
 
 We support external services that are not native to be integrated into the Subathon Manager.
 
-Specifically, external commands, ExternalDonation's, and ExternalSub's.
+Specifically, external Commands, ExternalDonation's, and ExternalSub's.
+
+These can be pushed into SubathonManager either via POST API or Websocket messages.
 
 ### External Commands
 
-`POST /api/data/control`
+API: `POST /api/data/control`
+
+WS: `/ws`
 
 ```json
 {
     "user": "name", // string, optional. Defaults to "External"
     "command": "CommandName", // string, must match a SubathonCommandType Enum Name. Required.
     "message": "", // string, command parameters or empty - required.
-    "type": "Command" // required
+    "type": "Command", // required
+    "ws_type": "Command" // required only if websocket
 }
 ```
 
@@ -69,13 +74,17 @@ The commands will be processed through the CommandService, so formatting for `me
 
 ### ExternalDonation
 
-`POST /api/data/control`
+API: `POST /api/data/control`
+
+WS: `/ws`
+
 ```json
 {
     "user": "name", // string, optional. Defaults to "External"
     "currency": "USD", // string. any valid 3 char currency code. Required.
     "amount": "12.34", // float as string. Required.
     "type": "ExternalDonation", // required
+    "ws_type": "IntegrationSource", // required only if websocket
     "id": "5fa57900-a69d-4944-9ff1-64c25801fb62" // guid. optional - if you want to persist a unique guid from your service.
 }
 
@@ -87,7 +96,10 @@ External donations are accepted and will follow the configuration value for seco
 
 ### ExternalSub
 
-`POST /api/data/control`
+API: `POST /api/data/control`
+
+WS: `/ws`
+
 ```json
 {
     "user": "name", // string, optional. Defaults to "External"
@@ -96,6 +108,7 @@ External donations are accepted and will follow the configuration value for seco
     "seconds": 60, // int. Required. Can be 0. How many seconds should this event add?
     "points": 1, // int. Required, Can be 0. How many points should this event add?
     "type": "ExternalSub", // required
+    "ws_type": "IntegrationSource", // required only if websocket
     "id": "5fa57900-a69d-4944-9ff1-64c25801fb62" // guid. optional - if you want to persist a unique guid from your service.
 }
 ```
@@ -108,7 +121,7 @@ External subscriptions or memberships are accepted. They will require (unless ex
 
 We support a way to remotely fetch and reconfigure the seconds or points of most EventTypes.
 
-`GET /api/data/values`
+API: `GET /api/data/values`
 
 ```json
 [
@@ -130,15 +143,46 @@ We support a way to remotely fetch and reconfigure the seconds or points of most
 ]
 ```
 
+To get continuous updates via websocket, connect with or send the following message, and you will receive config values anytime they update.
+
+```json
+{
+  "ws_type": "ValueConfig"
+}
+```
+
+and response will be 
+
+```json
+{
+  "type": "value_config",
+  "ws_type": "ValueConfig",
+  "data": [
+    {
+      "eventType": "TwitchSub",
+      "source": "Twitch",
+      "meta": "1000",
+      "seconds": 60,
+      "points": 1
+    },
+    {
+      "eventType": "TwitchSub",
+      "source": "Twitch",
+      "meta": "2000",
+      "seconds": 120,
+      "points": 2
+    }
+    //...
+  ]
+}
+```
+
 Will return *all* subathon values that have a points or seconds configuration, along with their source and meta data.
 
 The format it comes in will also be used to send PATCH/POST/PUT requests to update it. 
+________________________
 
-`PATCH /api/data/values`
-
-`POST`
-
-`PUT`
+API: `PATCH /api/data/values` / `POST` / `PUT`
 
 **payload**
 ```json
@@ -151,6 +195,24 @@ The format it comes in will also be used to send PATCH/POST/PUT requests to upda
     "points": 1
   }
 ]
+```
+
+If using websockets, push the following format
+
+```json
+{
+  "type": "value_config",
+  "ws_type": "ValueConfig",
+  "data": [
+    {
+      "eventType": "TwitchSub",
+      "source": "Twitch",
+      "meta": "1000",
+      "seconds": 20,
+      "points": 1
+    }
+  ]
+}
 ```
 
 You can send any number of values to update, and it will only modify those provided. Seconds or Points can be absent (but one must be present) - absent on will not be updated.
@@ -244,3 +306,27 @@ Ex
   }
 }
 ```
+
+____________________
+
+## Websocket Notes
+
+The websocket server can be connected to via `/ws` endpoint. For example, `ws://localhost:14040/ws`.
+
+If you connect via WebSocket and send the following message
+
+```json
+{"ws_type": "IntegrationConsumer"}
+```
+
+You will receive *all* the same Websocket data that overlay widgets receive except value config changes. See [Widget Development](Widget-Development) for details ojn this data.
+
+For value config changes, you can subscribe by sending the following as well
+
+```json
+{"ws_type": "ValueConfig"}
+```
+
+By default, when websockets connect, they receive the `Generic` ClientMessageType. This is replaced once another valid type is sent, and a websocket client connection can have multiple types subscribed to by sending new messages.
+
+Currently, you cannot unsubscribe from a message type without disconnecting.
